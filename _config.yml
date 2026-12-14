@@ -1,0 +1,22 @@
+title: Tecneli
+description: Soluções em tecnologia, infraestrutura, desenvolvimento, consultoria digital e produção audiovisual.
+url: "https://tecneli.com.br"
+baseurl: ""
+lang: pt-BR
+
+markdown: kramdown
+permalink: pretty
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
