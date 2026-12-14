@@ -1,0 +1,23 @@
+{
+  "name": "Tecneli Soluções",
+  "short_name": "Tecneli",
+  "description": "Soluções inteligentes em tecnologia, infraestrutura, assistência técnica e produção audiovisual.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#202124",
+  "theme_color": "#202124",
+  "icons": [
+    {
+      "src": "/assets/img/icone-light.png",
+      "sizes": "1000x1000",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icone-dark.png",
+      "sizes": "1000x1000",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

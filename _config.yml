@@ -15,6 +15,9 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+include:
+  - site.webmanifest
+
 exclude:
   - Gemfile
   - Gemfile.lock
